@@ -6,7 +6,7 @@ A production-grade authentication and authorization backend built with **TypeScr
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 Authentication systems are deceptively complex. Beyond basic login and registration, a robust system must handle:
 
@@ -21,7 +21,7 @@ This project implements a **complete, real-world authentication backend**, inten
 
 ---
 
-## 🧱 Architecture Overview
+##  Architecture Overview
 
 The system follows a **layered architecture** with strict separation of concerns:
 
@@ -49,7 +49,7 @@ This structure mirrors real production backends and enables maintainability, tes
 
 ---
 
-## 📐 Architecture Diagram
+##  Architecture Diagram
 
             ┌─────────────────────┐
             │      Client         │
@@ -90,42 +90,42 @@ This structure mirrors real production backends and enables maintainability, tes
 
 ---
 
-## 🔐 Authentication & Authorization Features
+##  Authentication & Authorization Features
 
-### ✅ User Registration
+###  User Registration
 - Email uniqueness enforced
 - Passwords hashed using bcrypt
 - Input validation with Zod
 
-### ✅ Login
+###  Login
 - Secure password comparison
 - JWT access token issuance
 - Account lockout on repeated failures
 
-### ✅ JWT-Based Authorization
+###  JWT-Based Authorization
 - Stateless access tokens
 - Middleware-based route protection
 - Role-based access control (RBAC)
 
-### ✅ Refresh Token Flow
+###  Refresh Token Flow
 - Long-lived refresh tokens
 - Rotation on use
 - Server-side storage and revocation
 
-### ✅ Password Reset
+###  Password Reset
 - One-time reset tokens
 - Tokens hashed before storage
 - Expiry enforced
 - Password re-hash on reset
 
-### ✅ Email Verification
+###  Email Verification
 - Secure verification tokens
 - Token hashing and expiry
 - Email verification state tracked in database
 
 ---
 
-## 🛡️ Security Design Decisions
+##  Security Design Decisions
 
 This project explicitly prioritizes security:
 
@@ -151,7 +151,7 @@ This project explicitly prioritizes security:
 
 ---
 
-## ⚙️ Tech Stack
+##  Tech Stack
 
 - **Language:** TypeScript
 - **Runtime:** Node.js
@@ -165,8 +165,8 @@ This project explicitly prioritizes security:
 
 ---
 
-## 🚀 Running the Project Locally
+##  Running the Project Locally
 
-### 1️⃣ Install dependencies
+###  Install dependencies
 ```bash
 npm install
